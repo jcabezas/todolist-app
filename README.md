@@ -181,3 +181,7 @@ docker exec -it todolist_db psql -U postgres -d todolist
 2. **Validaciones**: Ajustar reglas en `app/Models/TaskModel.php`
 3. **Rutas**: Agregar nuevas rutas en `app/Config/Routes.php`
 4. **Base de datos**: Modificar `database/init.sql` para datos iniciales
+
+## Ramas
+
+El proyecto gestiona las rama `master` y `dev`, para ambiente producción y desarrollo, respectivamente.
